@@ -47,7 +47,7 @@ Skrip ini ambil **tag rilis** (`v1.1.15`), bukan `main`, jadi kode yang diekseku
 
 **Cara paling cepat**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alfathzero/pterodactyl-theme/v1.1.15/quick-install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/v1.1.15/quick-install.sh | sudo bash
 ```
 Installer langsung tanya di terminal:
 1. deteksi panel,
@@ -58,21 +58,21 @@ Installer langsung tanya di terminal:
 
 **Non-interaktif**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alfathzero/pterodactyl-theme/v1.1.15/quick-install.sh | sudo bash -s -- --all --main-admin-id 6 --shop-url "https://t.me/toko-kamu" --yes
+curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/v1.1.15/quick-install.sh | sudo bash -s -- --all --main-admin-id 6 --shop-url "https://t.me/toko-kamu" --yes
 ```
 `--all` sudah termasuk tema + roles + gembok + maintenance + Chat Room + Foto Profil.
 Tema saja: tambah `--theme-only`. Lewati chat: `--no-chat`. Lewati profil: `--no-profile`.
 
 **Audit / dry-run**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alfathzero/pterodactyl-theme/v1.1.15/quick-install.sh -o /tmp/pti.sh
+curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/v1.1.15/quick-install.sh -o /tmp/pti.sh
 bash /tmp/pti.sh --dry-run
 sudo bash /tmp/pti.sh
 ```
 
 **Uninstall**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alfathzero/pterodactyl-theme/v1.1.15/quick-uninstall.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/v1.1.15/quick-uninstall.sh | sudo bash
 ```
 Default cabut **tema + roles + gembok + maintenance + Chat Room + Foto Profil** (data role, tabel chat, file avatar, & kolom profil disimpan). `--purge-all` untuk hapus tabel/kolom roles + state maintenance + tabel `chat_*` + data profil, `--theme-only` untuk cabut tema saja (roles/chat/profil dibiarkan), `--no-chat` biarkan chat, `--keep-profile` biarkan profil.
 
@@ -173,7 +173,7 @@ git --version || apt update && apt install -y git
 ### Step 3 — Clone repo-nya
 
 ```bash
-git clone https://github.com/alfathzero/pterodactyl-theme.git
+git clone https://github.com/hamzofficial/hamztech-themee.git
 cd pterodactyl-theme
 ```
 
@@ -267,7 +267,7 @@ Lalu hard refresh browser lagi (file tema selalu naik versi `?v=`-nya).
 **Kalau dulu install lewat `quick-install.sh`** (tidak punya folder repo), pakai ini:
 ```bash
 # lihat rencana dulu
-curl -fsSL https://raw.githubusercontent.com/alfathzero/pterodactyl-theme/v1.1.15/quick-uninstall.sh -o /tmp/ptu.sh
+curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/v1.1.15/quick-uninstall.sh -o /tmp/ptu.sh
 bash /tmp/ptu.sh --dry-run
 
 # hapus tema + roles + gembok + maintenance + Chat Room + Foto Profil
@@ -300,7 +300,7 @@ Pengumuman dashboard juga tetap disimpan di `storage/app/announcement.json`. Hap
 | Masalah | Solusi |
 |---|---|
 | `[!] Panel ga ketemu` | Jalanin pakai `PANEL_DIR=/lokasi/panel sudo -E ./install.sh` |
-| `/admin` 500 setelah pasang / uninstall tema | Sisa menu/orb/route widget di layout admin. Jalankan `curl -fsSL https://raw.githubusercontent.com/alfathzero/pterodactyl-theme/v1.1.15/fix-admin.sh \| sudo bash` atau `sudo ./fix-admin.sh`. Versi baru juga otomatis bersihin pas install/uninstall |
+| `/admin` 500 setelah pasang / uninstall tema | Sisa menu/orb/route widget di layout admin. Jalankan `curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/v1.1.15/fix-admin.sh \| sudo bash` atau `sudo ./fix-admin.sh`. Versi baru juga otomatis bersihin pas install/uninstall |
 | Server status kuning + leaderboard 0 online | Bukan tema. Wings/node belum konek ke panel. Cek `sudo -u www-data php artisan leaderboard:collect -v`, `crontab -u www-data -l`, `systemctl status cron`, `systemctl status wings --no-pager`. Kalau collector bilang gagal ke Wings: cek FQDN node, port, token, firewall, SSL |
 | Tema muncul separo / lama | Cache view: `sudo -u www-data php artisan view:clear` + purge cache browser/Cloudflare |
 | Orb player ga mau muter lagu | Format harus mp3/m4a/ogg/wav/flac/aac dan ukuran maks 64 MB per file |
