@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # ============================================================
-#  quick-uninstall.sh — hapus pterodactyl-theme (tag tetap + verifikasi)
+#  quick-uninstall.sh — hapus hamztech-themee (tag tetap + verifikasi)
 #
 #  Pakai:
-#    curl -fsSL https://raw.githubusercontent.com/alfathzero/\
-#pterodactyl-theme/v1.1.15/quick-uninstall.sh -o /tmp/ptu.sh
+#    curl -fsSL https://raw.githubusercontent.com/hamzofficial/\
+#hamztech-themee/v1.1.15/quick-uninstall.sh -o /tmp/ptu.sh
 #    bash /tmp/ptu.sh --dry-run
 #    sudo bash /tmp/ptu.sh --yes
 #
@@ -48,7 +48,7 @@ die()  { printf '[x] %s\n' "$*" >&2; exit 1; }
 
 usage() {
   cat <<'EOF'
-quick-uninstall.sh — hapus pterodactyl-theme
+quick-uninstall.sh — hapus hamztech-themee
   Tanpa flag = cabut tema + roles + gembok + maintenance + Chat Room + Foto Profil
   (tabel chat_*, data role, & file avatar disimpan).
 
