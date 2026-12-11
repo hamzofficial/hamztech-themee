@@ -29,7 +29,7 @@
 # ============================================================
 set -euo pipefail
 
-REPO="alfathzero/pterodactyl-theme"
+REPO="hamzofficial/hamztech-themee"
 DEFAULT_REF="v1.1.15"
 DEFAULT_PANEL="/var/www/pterodactyl"
 MIN_PANEL="1.11.0"
@@ -53,7 +53,7 @@ SKIP_MAINTENANCE="${SKIP_MAINTENANCE:-0}"
 DO_ALL=0
 THEME_ONLY=0
 MODE_SET=0
-SHOP_URL=""
+SHOP_URL="https://t.me/Auto_Order_HamzTech_bot"
 SHOP_URL_SET=0
 
 log()  { printf '%s\n' "$*"; }
