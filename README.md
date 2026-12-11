@@ -1,5 +1,23 @@
 # Pterodactyl Theme Pack 🌙
 
+
+## Quick Install HAMZTECH
+
+Jalankan dari server Pterodactyl sebagai root:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/main/quick-install.sh | sudo bash
+```
+
+Untuk memasang tema sekaligus modul Chat Room:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hamzofficial/hamztech-themee/main/quick-install.sh | sudo bash -s -- --chat
+```
+
+Opsi `--chat` memasang tema utama terlebih dahulu, lalu menjalankan `chat-install.sh`.
+Jika panel tidak berada di `/var/www/pterodactyl`, atur `PANEL_DIR`. Installer juga meminta `SHOP_URL` jika belum disediakan.
+
 Tema gelap glass + animasi buat **Pterodactyl Panel 1.11+** (Ubuntu 24.04 / PHP 8.3, tidak perlu rebuild React — 100% CSS/JS injeksi lewat blade template).
 
 Dibuat buat **alfa-marketdua-officialss.alfamarket2.my.id** — bebas dipakai ulang.

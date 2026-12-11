@@ -23,7 +23,7 @@
 # ============================================================
 set -euo pipefail
 
-REPO="hamzofficial/hamztech-themee"
+REPO="alfathzero/pterodactyl-theme"
 DEFAULT_REF="v1.1.15"
 DEFAULT_PANEL="/var/www/pterodactyl"
 
